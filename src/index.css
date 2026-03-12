@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B2C1C;
+  --color-secondary: #D1EADF;
+  --color-accent: #B5E942;
+  --color-background: #F5F7F5;
+  --color-surface: #FFFFFF;
+  --color-text-main: #1E293B;
+  --color-text-muted: #64748B;
+
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-text-main font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-surface border border-black/5 shadow-sm rounded-2xl;
+}
